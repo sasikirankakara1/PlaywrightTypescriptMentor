@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "auth_token",
+      "value": "",
+      "domain": "travel.agileway.net",
+      "path": "/",
+      "expires": 1811654423.743011,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_agiletravel_session",
+      "value": "Qk0zM1hYNFhTV0ZUVTA3R3NWRy9TY0l1dWlwZlBObzY0WVVEZmFnOGpJZlNoakJ3OVBXS05jYlhTNmZHU1VDZU5ISEUvWEQ3MktycE9sTkhLWExJZjZhL0xHejI0YXNlK05nZFBwRlp5cXc9LS0wRWU0MzhYc0pQK2wrUnd2dzEveDVBPT0%3D--ae94dbf4ae7aadd72e2d12f47a1dee9991f6a6c5",
+      "domain": "travel.agileway.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
