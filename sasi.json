@@ -1,0 +1,65 @@
+{
+  "cookies": [
+    {
+      "name": "auth_token",
+      "value": "",
+      "domain": "travel.agileway.net",
+      "path": "/",
+      "expires": 1811654423.743011,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_agiletravel_session",
+      "value": "Qk0zM1hYNFhTV0ZUVTA3R3NWRy9TY0l1dWlwZlBObzY0WVVEZmFnOGpJZlNoakJ3OVBXS05jYlhTNmZHU1VDZU5ISEUvWEQ3MktycE9sTkhLWExJZjZhL0xHejI0YXNlK05nZFBwRlp5cXc9LS0wRWU0MzhYc0pQK2wrUnd2dzEveDVBPT0%3D--ae94dbf4ae7aadd72e2d12f47a1dee9991f6a6c5",
+      "domain": "travel.agileway.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AC_SF_8CEFDA09D5",
+      "value": "cd7917e1b475912acf00fa85e152eebf",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "en",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1780753200.271738,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "currency",
+      "value": "USD",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1780753200.27176,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "customer",
+      "value": "NVY4WnE0S0Jsc3lNZXE1eDQyS2Jlcy9hdW9PYW55S0dJdGJ3WEFESXJjOHFaaVNCSE9UNE5MN0crbjN2ZWljck5ma2NrUHVDbStZQ1g4U1liK25yWVNDek9qT2dwbUdrRVo4NzhlZ1dpb21UcDRsbUVQb3dCZDJzQmQ5MkRPV2FFWDErUjN4TnZ6R2wzSklaM2ljcVpBPT06OiQ07zzWbVqn5Vn7m165VCw%3D",
+      "domain": "automationteststore.com",
+      "path": "/",
+      "expires": 1809697202.337436,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
